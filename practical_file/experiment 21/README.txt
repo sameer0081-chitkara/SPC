@@ -1,0 +1,3 @@
+aim:
+Experiment with auto, static, register,
+and extern variables.

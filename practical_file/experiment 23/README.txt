@@ -1,0 +1,4 @@
+AIM:
+
+Practice while an array of integers is
+given, find all duplicates in the array.

@@ -1,0 +1,3 @@
+AIM: 
+Use array concept to find transpose of a
+Matrix
